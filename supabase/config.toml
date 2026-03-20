@@ -1,0 +1,4 @@
+project_id = "jmxsdxiqhcicasiddmdg"
+
+[functions.get-tasks]
+verify_jwt = false
