@@ -3,7 +3,7 @@ const express = require('express');
 const router = express.Router();
 
 router.get('/api/users', (req, res) => {
-  const q = "SELECT * FROM users WHERE id = " + req.query.id;
+  const q = "SELECT * FROM users WHERE id = $1"; db.query(q, [req.query.id]);
   db.query(q, (err, rows) => res.json(rows));
 });
 
